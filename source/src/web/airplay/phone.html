@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect AirPlay · LAN Mirror</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/airplay/phone.js"></script>
+</head>
+<body class="phone-page">
+  <main class="phone-card">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"></span><p>LAN Mirror</p></div>
+    <div class="phone-content">
+      <p class="status" id="status" role="status">Connecting</p>
+      <h1 id="heading">Pairing with Windows</h1>
+      <p id="detail">Keep the viewer open on the laptop.</p>
+    </div>
+    <ol class="airplay-steps" id="instructions" hidden>
+      <li>Swipe down from the top right to open <strong>Control Center</strong>.</li>
+      <li>Tap <strong>Screen Mirroring</strong> and select <strong id="receiver"></strong>.</li>
+      <li>If iOS asks for a PIN, check the Windows viewer.</li>
+    </ol>
+  </main>
+</body>
+</html>

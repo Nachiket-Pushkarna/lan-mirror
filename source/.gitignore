@@ -1,0 +1,7 @@
+node_modules/
+.local/
+coverage/
+windows/input/bin/
+windows/input/obj/
+*.log
+dist/

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AirPlay · LAN Mirror</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/airplay/viewer.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon" aria-hidden="true"></span><h1>LAN Mirror</h1></div>
+    </header>
+
+    <div class="workspace">
+      <section class="display-panel" aria-labelledby="stage-title">
+        <div class="stage">
+          <div class="placeholder">
+            <span class="screen-icon" aria-hidden="true"></span>
+            <p class="status stage-status" id="status" role="status">Connecting to LAN Mirror</p>
+            <h2 id="stage-title">Mirror across iPhone apps</h2>
+            <p id="stage-message">After pairing, the iPhone screen opens in a separate Windows window.</p>
+            <div class="airplay-pin" id="pin-panel" hidden>
+              <p>Enter this PIN on the iPhone if prompted</p>
+              <strong id="pin"></strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pair-panel" aria-labelledby="pair-title">
+        <h2 id="pair-title">Pair your iPhone</h2>
+        <p>Use the same local network on both devices.</p>
+        <ol class="airplay-steps">
+          <li>Start AirPlay on this PC.</li>
+          <li>Open <strong>Control Center → Screen Mirroring</strong>.</li>
+          <li>Select <strong>LAN Mirror AirPlay</strong>.</li>
+        </ol>
+        <button id="start-airplay" type="button" disabled>Start AirPlay</button>
+        <button id="stop" class="stop" type="button" disabled>End session</button>
+        <div id="qr-panel" hidden>
+          <p>Or scan this code to start AirPlay from your iPhone.</p>
+          <div class="qr-frame">
+            <p id="qr-placeholder">Preparing QR code</p>
+            <img id="qr" width="288" height="288" alt="Scan with your iPhone camera to start the AirPlay receiver" hidden>
+          </div>
+          <button id="new-code" type="button">New QR code</button>
+        </div>
+      </aside>
+    </div>
+
+    <section class="pair-panel control-panel" id="control-panel" aria-labelledby="control-title" hidden>
+      <h2 id="control-title">Mouse and keyboard</h2>
+      <p id="control-description" role="status">Pair your iPhone over Bluetooth to use your PC mouse and keyboard.</p>
+      <div class="pair-actions">
+        <button type="button" id="control-start">Set up Bluetooth control</button>
+        <button type="button" id="control-select" hidden>Use paired iPhone</button>
+        <button type="button" id="control-stop" class="quiet" hidden>Stop Bluetooth control</button>
+      </div>
+      <div id="control-pad" class="control-pad" tabindex="0" role="application" aria-label="iPhone trackpad and keyboard" aria-describedby="control-description" hidden>
+        iPhone trackpad and keyboard
+      </div>
+    </section>
+  </main>
+</body>
+</html>

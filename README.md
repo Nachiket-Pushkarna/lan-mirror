@@ -1,5 +1,7 @@
 # LAN Mirror
 
+The application code, tests, and Windows packaging scripts are in [source](source/). See the [source README](source/README.md) for build instructions.
+
 Mirror an iPhone to a Windows 11 x64 PC over the local network. LAN Mirror uses iPhone Screen Mirroring, a Windows Direct3D video window, and optional Bluetooth mouse, keyboard, and one-finger touchscreen control. It requires no iPhone app or user account.
 
 ## Use the Windows release
