@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download LAN Mirror for Windows 11 and mirror your iPhone over your local Wi-Fi network.">
+  <meta name="theme-color" content="#10172e">
+  <title>LAN Mirror for Windows</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="shell header">
+    <a href="./" class="brand"><span class="brand-icon" aria-hidden="true"></span>LAN Mirror</a>
+    <nav aria-label="Page navigation">
+      <a href="#setup">Setup</a>
+      <a href="#help">Help</a>
+    </nav>
+  </header>
+  <main>
+    <section class="shell hero">
+      <div class="intro">
+        <h1>Mirror your iPhone on Windows.</h1>
+        <p class="summary">See your iPhone screen on your PC over local Wi-Fi. Use AirPlay from Control Center, with no iPhone app or account.</p>
+        <a class="download-button" href="https://github.com/Nachiket-Pushkarna/lan-mirror/releases/download/v0.1.0/LAN-Mirror-0.1.0-win-x64.zip">Download for Windows</a>
+        <p class="release">Windows 11 x64 · v0.1.0 · 77 MB ZIP</p>
+      </div>
+      <div class="diagram" role="img" aria-label="An iPhone sends its screen over local Wi-Fi to a Windows monitor.">
+        <span class="diagram-label">Local Wi-Fi</span>
+        <div class="diagram-line"></div>
+        <div class="monitor">
+          <div class="monitor-bar"><b></b><b></b><b></b></div>
+          <div class="monitor-screen"><div class="mirrored wallpaper"><div class="clock-face"><i></i></div><small>Clock</small></div></div>
+        </div>
+        <div class="phone wallpaper"><span class="camera"></span><div class="clock-face"><i></i></div><small>Clock</small><span class="home-bar"></span></div>
+        <div class="diagram-caption"><span>iPhone</span><span>Windows PC</span></div>
+      </div>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="shell">
+        <h2 id="setup-title">Start mirroring</h2>
+        <ol class="steps">
+          <li><h3>Run LAN Mirror</h3><p>Extract the ZIP and double-click <strong>Start LAN Mirror.cmd</strong>. The first run needs internet access to download the media runtime.</p></li>
+          <li><h3>Start AirPlay</h3><p>Connect your PC and iPhone to the same Wi-Fi. In the LAN Mirror window on Windows, choose <strong>Start AirPlay</strong>.</p></li>
+          <li><h3>Connect your iPhone</h3><p>Open <strong>Control Center → Screen Mirroring</strong> and select <strong>LAN Mirror AirPlay</strong>. If asked, enter the PIN shown on your PC.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="shell help" id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Setup help</h2>
+      <div>
+        <details><summary>Why can’t my iPhone find the PC?</summary><p>Check that AirPlay is running in LAN Mirror and both devices are on the same local network. Guest Wi-Fi can block connections between devices. If Windows Firewall prompts you on a trusted private network, allow the receiver for that network.</p></details>
+        <details><summary>How do I use my mouse or keyboard?</summary><p>After mirroring starts, select <strong>Set up Bluetooth control</strong>. On your iPhone, open <strong>Settings → Accessibility → Touch → AssistiveTouch → Devices → Bluetooth Devices</strong> and pair the PC. Back on Windows, choose <strong>Use paired iPhone</strong>. This requires a PC Bluetooth adapter and driver that support the Bluetooth LE peripheral role.</p></details>
+        <details><summary>Can I pair with a QR code?</summary><p>Yes. Open <strong>Start LAN Mirror with QR.cmd</strong> and follow the <a href="./setup-guide.txt">included QR setup guide</a> to trust your PC’s local certificate. The standard launcher connects through Control Center without that certificate.</p></details>
+        <details><summary>What’s in the download?</summary><p>The ZIP includes the unsigned Windows launcher, the AirPlay receiver, the Bluetooth helper, and their source notices. LAN Mirror requests up to 1080p at 60 fps. Actual video quality depends on the devices and network.</p><p><a href="https://github.com/Nachiket-Pushkarna/lan-mirror/releases/download/v0.1.0/LAN-Mirror-0.1.0-win-x64.zip.sha256" download>Download the SHA-256 checksum</a></p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>LAN Mirror</span><a href="./setup-guide.txt">Full setup guide</a></footer>
+</body>
+</html>
+

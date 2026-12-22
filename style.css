@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --ink: #10172e;
+  --muted: #505a71;
+  --blue: #193fce;
+  --paper: #fbfcff;
+  --line: #d4dcec;
+  font: 1rem/1.55 "Segoe UI", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+a { color: var(--blue); text-underline-offset: .19em; }
+:focus-visible { outline: 3px solid #2961eb; outline-offset: 5px; }
+.shell { width: min(100% - 3rem, 74rem); margin-inline: auto; }
+.header, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.header { height: 4.8rem; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: .7rem; color: var(--ink); font-weight: 760; text-decoration: none; }
+.brand-icon { width: 1.4rem; height: 1.05rem; border: 2px solid var(--blue); border-radius: .22rem; position: relative; }
+.brand-icon::after { content: ""; border: 2px solid var(--blue); border-radius: .16rem; position: absolute; right: -.28rem; bottom: -.28rem; width: .48rem; height: .72rem; background: var(--paper); }
+nav { display: flex; gap: clamp(1.05rem, 4vw, 2.7rem); }
+nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+.hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: clamp(1.8rem, 5vw, 5rem); align-items: center; padding-block: clamp(3rem, 8vw, 7.7rem); }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(3rem, 5.8vw, 5.65rem); font-weight: 775; line-height: .99; letter-spacing: -.072em; text-wrap: balance; }
+.summary { margin: 1.6rem 0 1.8rem; color: var(--muted); font-size: clamp(1.03rem, 2vw, 1.2rem); max-width: 30rem; }
+.download-button { display: inline-block; text-decoration: none; font: inherit; font-weight: 680; border: 0; border-radius: .65rem; padding: .9rem 1.35rem; background: var(--blue); color: white; cursor: pointer; }
+.download-button:hover { background: #1734a6; }
+.release { font-size: .92rem; color: var(--muted); margin-top: .65rem; }
+
+.diagram { aspect-ratio: 1.29; min-width: 0; position: relative; overflow: hidden; border-radius: 1.45rem; color: #dce6ff; background: radial-gradient(ellipse at 62% 42%, #263d86, #141f4a 70%); isolation: isolate; }
+.diagram::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(#c3d4ff13 1px, transparent 1px), linear-gradient(90deg, #c3d4ff13 1px, transparent 1px); background-size: 1.5rem 1.5rem; mask-image: radial-gradient(ellipse at 60% 40%, #000, transparent 85%); }
+.diagram-label { position: absolute; top: 10%; left: 8%; font: 600 .9rem ui-monospace, monospace; }
+.diagram-line { position: absolute; left: 24%; right: 25%; top: 50%; height: 2px; background: repeating-linear-gradient(90deg, #c7d6ff 0 7px, transparent 7px 13px); }
+.monitor { position: absolute; top: 20%; right: 8%; width: 58%; height: 57%; border: 1px solid #aabdf0; border-radius: .7rem; background: #0d1637; box-shadow: 0 1rem 3rem #070e3280; }
+.monitor-bar { display: flex; align-items: center; gap: .25rem; height: 12%; padding-left: .65rem; border-bottom: 1px solid #7284bd65; }
+.monitor-bar b { display: block; width: .25rem; height: .25rem; background: #a3b5ed; border-radius: 50%; }
+.monitor-screen { display: grid; place-items: center; height: 88%; padding: .45rem; }
+.wallpaper { background: radial-gradient(ellipse at 68% 73%, #b0ffe3, #68d7d7 28%, #405bd4 64%, #293ba7); }
+.mirrored { width: 43%; height: 100%; border-radius: .2rem; display: grid; place-content: center; justify-items: center; gap: .42rem; color: #10172e; }
+.phone { position: absolute; top: 27%; left: 9%; width: 23%; height: 53%; display: grid; place-content: center; justify-items: center; gap: .42rem; border-radius: clamp(.7rem, 2vw, 1.3rem); border: .24rem solid #0e193a; box-shadow: 0 0 0 1px #bbcafa, 0 .8rem 2rem #050b3d99; color: #10172e; }
+.camera { position: absolute; width: 30%; height: 4%; top: 5%; left: 35%; background: #0e193a; border-radius: 1rem; }
+.home-bar { position: absolute; bottom: 4%; left: 30%; width: 40%; height: 1.1%; background: #162551; border-radius: 1rem; }
+.clock-face { width: clamp(1.4rem, 5vw, 2.65rem); aspect-ratio: 1; background: #edfaff; border-radius: 50%; position: relative; box-shadow: 0 .3rem .8rem #142c5e40; }
+.clock-face i, .clock-face i::after { position: absolute; left: 50%; top: 50%; background: #192946; border-radius: 1rem; }
+.clock-face i { width: 2px; height: 29%; transform-origin: 0 0; transform: rotate(145deg); }
+.clock-face i::after { content: ""; inset: 0; width: 2px; height: 75%; transform-origin: 0 0; transform: rotate(95deg); }
+.wallpaper small { font-size: .8rem; font-weight: 650; }
+.diagram-caption { position: absolute; left: 9%; right: 8%; bottom: 7%; display: grid; grid-template-columns: 27% 1fr; text-align: center; font-size: .91rem; gap: 1.1rem; }
+
+.setup { background: #ecf1ff; padding-block: clamp(2.5rem, 6vw, 5.3rem); }
+h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 1.09; letter-spacing: -.055em; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4rem; padding: 0; margin: 2.2rem 0 0; list-style: none; counter-reset: step; }
+.steps li { counter-increment: step; border-top: 1px solid #aab9dc; padding-top: 1.1rem; }
+.steps h3 { font-size: 1.16rem; margin-bottom: .45rem; }
+.steps h3::before { content: counter(step) ". "; color: var(--blue); }
+.steps p, details p { color: var(--muted); }
+.help { padding-block: clamp(2.8rem, 7vw, 6.2rem); display: grid; grid-template-columns: 1fr 1.65fr; gap: 2rem; }
+details { border-top: 1px solid var(--line); padding: .9rem 0; }
+details:last-child { border-bottom: 1px solid var(--line); }
+details p { padding: .65rem 0 0 1rem; }
+summary { font-weight: 650; cursor: pointer; }
+.footer { border-top: 1px solid var(--line); padding-block: 1.4rem; font-size: .95rem; }
+.footer span { font-weight: 650; }
+
+@media (max-width: 740px) {
+  .shell { width: calc(100% - 2rem); }
+  .hero, .help { grid-template-columns: 1fr; }
+  h1 { max-width: 12ch; }
+  .steps { grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1.45rem; }
+  .diagram { max-width: 32rem; }
+}
+
